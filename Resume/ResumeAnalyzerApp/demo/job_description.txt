@@ -1,0 +1,7 @@
+Job Title: Senior Backend Engineer
+Requirements:
+- Strong experience in Java and Spring Boot.
+- Experience with Cloud platforms (AWS/Azure).
+- Knowledge of Kubernetes and Docker.
+- Experience with CI/CD pipelines.
+- Familiarity with NoSQL databases like MongoDB.

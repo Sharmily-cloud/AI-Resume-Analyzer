@@ -1,0 +1,5 @@
+John Doe
+Email: john.doe@example.com
+Skills: Java, Spring Boot, Docker, SQL, Git, Linux
+Experience: 5 years of backend development using Java and Spring Boot. Worked with microservices and containerization using Docker.
+Education: B.S. in Computer Science
